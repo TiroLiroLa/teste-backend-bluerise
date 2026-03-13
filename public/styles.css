@@ -1,0 +1,60 @@
+:root {
+  color-scheme: light;
+  --bg: #f5f2eb;
+  --ink: #202020;
+  --accent: #005f73;
+  --card: #fffaf0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--ink);
+  background: radial-gradient(circle at top right, #e9d8a6 0%, var(--bg) 55%);
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1 {
+  margin-bottom: 4px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #d8cbb4;
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+form {
+  display: grid;
+  gap: 8px;
+}
+
+input,
+button {
+  font: inherit;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+}
+
+button {
+  border: none;
+  color: #fff;
+  background: var(--accent);
+  cursor: pointer;
+}
+
+pre {
+  white-space: pre-wrap;
+}
