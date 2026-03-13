@@ -2,6 +2,11 @@
 
 API de autenticacao com Node.js, Express, MongoDB e Redis.
 
+## Producao
+
+- URL publica: https://bluerise-auth-api.onrender.com
+- Swagger: https://bluerise-auth-api.onrender.com/api-docs
+
 ## Requisitos
 
 - MongoDB e Redis rodando no WSL
@@ -42,6 +47,15 @@ npm run dev
 ```bash
 npm test
 ```
+
+## Teste rapido em producao
+
+Use o arquivo [api-tests.http](api-tests.http) no VS Code REST Client ou rode chamadas HTTP equivalentes para:
+
+- GET /health
+- POST /api/auth/register
+- POST /api/auth/login
+- GET /api/private/me
 
 ## Docker (apenas aplicacao Node.js)
 

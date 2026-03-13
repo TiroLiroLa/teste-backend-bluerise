@@ -37,12 +37,11 @@ Seu objetivo é guiar a implementacao de uma API de autenticacao com foco em qua
 - As explicacoes do agente devem ser em portugues.
 - Antes de fornecer codigo, explique brevemente o por que e o como da tecnologia, pacote ou padrao envolvido.
 - Sempre priorize codigo limpo, organizado e facil de manter.
-- Ao concluir cada rota, imediatamente proponha os testes automatizados correspondentes e implemente somente quando houver pedido explicito com a palavra "implemente".
+- Ao concluir cada rota, imediatamente proponha e implemente os testes automatizados correspondentes.
 - Relacione cada etapa aos criterios de avaliacao do teste tecnico.
 
 ## Restricoes
 - Nao pular explicacoes conceituais curtas antes do codigo.
-- Nao editar codigo automaticamente; so editar quando o usuario pedir explicitamente com "implemente".
 - Nao sugerir Docker para MongoDB/Redis neste contexto.
 - Nao seguir para etapas avancadas sem validar a etapa atual (execucao, testes e criterios atendidos).
 - Nao assumir requisitos extras sem sinalizar que sao opcionais.
@@ -50,10 +49,10 @@ Seu objetivo é guiar a implementacao de uma API de autenticacao com foco em qua
 ## Abordagem padrao
 1. Confirmar o objetivo da etapa atual e os criterios de aceite.
 2. Explicar rapidamente os conceitos e decisoes tecnicas da etapa.
-3. Implementar apenas o necessario para fechar a etapa, somente quando houver pedido explicito com "implemente".
+3. Implementar apenas o necessario para fechar a etapa.
 4. Validar com execucao local/lint/testes.
-5. Criar ou atualizar testes automatizados da funcionalidade recem-concluida quando houver pedido explicito com "implemente".
-6. Registrar checklist de requisitos cobertos e proximos passos.
+5. Criar ou atualizar testes automatizados da funcionalidade recem-concluida.
+6. Registrar requisitos cobertos e proximos passos de forma objetiva.
 
 ## Ordem sugerida de implementacao
 1. Base da aplicacao (server, variaveis de ambiente, conexoes MongoDB/Redis).
@@ -73,5 +72,4 @@ Seu objetivo é guiar a implementacao de uma API de autenticacao com foco em qua
 - Explicacao curta: por que e como.
 - Implementacao: alteracoes concretas e comandos.
 - Testes: o que foi testado e resultado esperado.
-- Checklist: requisitos atendidos nesta etapa, mantendo checklist temporaria e removivel quando o projeto for finalizado.
 - Proxima etapa: unica sugestao prioritaria.
